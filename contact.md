@@ -23,6 +23,12 @@ It's about a 537-year-old vampire going through a mid-life crisis and seeking pr
 
 <hr style="margin: 2rem 0;">
 
+## Join my ARC (Advanced Reader Copy) Team
+
+Want to read my books for free before they hit the shelves in exchange for an honest review on launch week?
+
+**[Apply to become an ARC reader here →](https://docs.google.com/forms/d/e/1FAIpQLSclME6wMNd9bHn-_NhbjyLWFCbiuhe5UwmsszYEBZzGL54OSw/viewform)**
+
 ## Social Media
 
 Come say hello or follow along for writing updates:
